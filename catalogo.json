@@ -1,5 +1,5 @@
 {
-  "version": 21,
+  "version": 22,
   "catalogo": [
     {
       "nombre": "1 to 10",
@@ -5409,6 +5409,10 @@
         {
           "nombre": "CAPITULO 10",
           "url": "https://github.com/onaranjosimeusfq-byte/versionmlove/releases/download/tr/tr_t4_10.mp4"
+        },
+         {
+          "nombre": "CAPITULO 11",
+          "url": "https://github.com/onaranjosimeusfq-byte/versionmlove/releases/download/tr/tr_t4_11.mp4"
         }
       ],
       "estado": "En emisión"
